@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body, #root {
+  background-color: #1a1a1a; /* Cinza escuro quase preto, usando a cor do tailwind.config.js */
+}
+
+/* Suporte global para 3D */
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+}
